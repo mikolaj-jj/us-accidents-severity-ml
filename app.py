@@ -516,9 +516,5 @@ if current_data:
             st.markdown(f"- Temperatura: **{val_temp:.1f} °F** ({temp_c:.1f} °C){temp_changed}")
             st.markdown(f"- Godzina zdarzenia: **{val_hour:02d}:00**{hour_changed}")
             st.markdown(f"- Pogoda: **{orig_weather_str}**{weather_changed}")
-
-    # Dodatkowy rozwijany podgląd wszystkich surowych cech historycznych
-    with st.expander("Podgląd pełnego wektora cech historycznych zdarzenia", expanded=False):
-        st.dataframe(display_df.iloc[[selected_idx]], hide_index=True, use_container_width=True)
 else:
     st.info("Brak wczytanych danych historycznych do wyświetlenia.")
